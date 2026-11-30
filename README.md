@@ -46,6 +46,7 @@ All the layers are in EPSG:4326 and the text is UTF-8.
 | `AGEE_inegi19_mx` | States | INEGI 2019 | no |
 | `AGEM_inegi19_mx`, `AGEM_inegi25_mx` | Municipalities | INEGI 2019, 2025 | no |
 | `loc_inegi19_mx` | Urban localities | INEGI 2019 | no |
+| `iter_2010_loc` | Localities (ITER), with population (table) | INEGI, Census 2010 | no |
 | `iter_2020_loc` | Localities (ITER), with population (table) | INEGI, Census 2020 | no |
 | `AGEB_inegi_2019` | Urban AGEB | INEGI 2019 | yes |
 | `blocks_ine20_mx` | Blocks | INE 2020 | yes |

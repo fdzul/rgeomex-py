@@ -100,6 +100,12 @@ def main() -> None:
                            dtype={"entidad": str, "mun": str, "loc": str})
     write(iter_loc, "iter_2020_loc", rows)
 
+    # ITER 2010 localities (same columns; coordinates converted in R from the
+    # degrees-minutes-seconds of INEGI to decimal degrees)
+    iter_10 = pd.read_csv(SRC / "iter_2010_loc.csv",
+                          dtype={"entidad": str, "mun": str, "loc": str})
+    write(iter_10, "iter_2010_loc", rows)
+
     # 5. manifest and registry
     man = pd.DataFrame(rows)
     man.to_csv(OUT / "manifest.csv", index=False)

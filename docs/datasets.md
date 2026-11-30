@@ -6,6 +6,7 @@
 | `AGEM_inegi19_mx` | Municipalities | INEGI 2019 | no | 2,465 |
 | `AGEM_inegi25_mx` | Municipalities | INEGI 2025 | no | 2,478 |
 | `loc_inegi19_mx` | Urban localities | INEGI 2019 | no | 4,553 |
+| `iter_2010_loc` | Localities (ITER) with population, table | INEGI, Census 2010 | no | 192,247 |
 | `iter_2020_loc` | Localities (ITER) with population, table | INEGI, Census 2020 | no | 189,432 |
 | `AGEB_inegi_2019` | Urban AGEB | INEGI 2019 | yes | 62,732 |
 | `blocks_ine20_mx` | Blocks (*manzanas*) | INE 2020 | yes | 1,556,070 |

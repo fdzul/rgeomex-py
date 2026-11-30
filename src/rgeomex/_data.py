@@ -24,9 +24,10 @@ BY_STATE = ("AGEB_inegi_2019", "blocks_ine20_mx", "blocks_ine20_mx_centroid",
             "sectores_ine20_mx")
 #: whole datasets
 WHOLE = ("AGEE_inegi19_mx", "AGEM_inegi19_mx", "AGEM_inegi25_mx",
-         "loc_inegi19_mx", "hrl_mx", "pua_mx", "ua_mx", "iter_2020_loc")
+         "loc_inegi19_mx", "hrl_mx", "pua_mx", "ua_mx", "iter_2010_loc",
+         "iter_2020_loc")
 #: tables without geometry
-TABLES = ("iter_2020_loc",)
+TABLES = ("iter_2010_loc", "iter_2020_loc")
 
 
 def _registry() -> dict[str, str]:

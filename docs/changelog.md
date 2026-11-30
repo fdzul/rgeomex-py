@@ -1,5 +1,10 @@
 # Changelog
 
+## Data v1, update (2026-11-30)
+
+- New file `iter_2010_loc.parquet`: the localities of the ITER 2010 (INEGI),
+  with the same columns as `iter_2020_loc` (coordinates in decimal degrees).
+
 ## rgeomex 0.1.0 (2026-11-19)
 
 First release of the Python version of rgeomex.
