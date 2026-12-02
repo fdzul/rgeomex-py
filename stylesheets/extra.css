@@ -1,0 +1,9 @@
+
+/* header icon links (GitHub, Python, R) */
+.md-header__source.dengue-links {
+  display: flex;
+  align-items: center;
+  width: auto;
+  margin-left: 0.4rem;
+  max-width: none;
+}
