@@ -8,3 +8,4 @@ build/
 # data built locally (published as release assets, not in git)
 data-raw/rgeomex_export/
 data-raw/release/
+site/
