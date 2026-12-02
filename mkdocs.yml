@@ -45,10 +45,10 @@ nav:
   - Maps: maps.md
   - Reference: reference.md
   - About:
-      - Citation: citation.md
       - Changelog: changelog.md
       - License: license.md
   - Español: es.md
+  - Citation: citation.md
   - Python package: https://fdzul.github.io/rgeomex-py/
   - R package: https://fdzul.github.io/rgeomex/
   - R-universe: https://fdzul.r-universe.dev/rgeomex
