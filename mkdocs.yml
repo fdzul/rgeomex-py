@@ -12,16 +12,22 @@ theme:
   favicon: assets/favicon.png
   language: en
   palette:
-    - scheme: default
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
       primary: teal
       toggle:
         icon: material/weather-night
-        name: Dark mode
-    - scheme: slate
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
       primary: teal
       toggle:
         icon: material/weather-sunny
-        name: Light mode
+        name: Switch to system preference
   features:
     - navigation.tabs
     - navigation.tabs.sticky
@@ -43,6 +49,11 @@ nav:
       - Changelog: changelog.md
       - License: license.md
   - Español: es.md
+  - Python package: https://fdzul.github.io/rgeomex-py/
+  - R package: https://fdzul.github.io/rgeomex/
+  - R-universe: https://fdzul.r-universe.dev/rgeomex
+  - dengueverse: https://fdzul.github.io/dengueverse/
+  - GitHub: https://github.com/fdzul/rgeomex-py
 
 plugins:
   - search
@@ -60,3 +71,6 @@ markdown_extensions:
   - tables
   - pymdownx.highlight
   - pymdownx.superfences
+
+extra_css:
+  - stylesheets/extra.css
